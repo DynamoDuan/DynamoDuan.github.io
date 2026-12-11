@@ -23,7 +23,7 @@ based on [Jekyll Now](https://github.com/barryclark/jekyll-now) and
 [Jon Barron's website](https://jonbarron.info/).
 See `LICENSE` for the template license.
 
-The current favicon is a simplified, dark olive recoloring of a Fender
+The current favicon is a simplified, Jade Pearl-inspired recoloring of a Fender
 Telecaster product photograph with a maple fretboard and headstock,
 sourced from [Bananas at Large](https://www.bananas.com/products/fender-american-professional-classic-telecaster-electric-guitar-maple-fingerboard-faded-sherwood-green-metallic).
 Earlier revisions used a recolored
