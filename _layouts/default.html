@@ -34,9 +34,8 @@
               <h1>
                 Peiqi Duan  
               </h1>
-              <p>Hello! I'm Peiqi Duan, a senior undergraduate in the <a href="https://iiis.tsinghua.edu.cn/en/yaoclass/">Yao Class</a> at IIIS, Tsinghua University. I'm currently working on representation learning for loco-manipulation. I was fortunate to work with <a href="http://hxu.rocks/">Prof. Huazhe Xu</a> on robot learning. I also interned with
-                <a href="https://yuewang.xyz/">Prof. Yue Wang</a> on real-to-sim transfer.
-              </p>
+              <p>I'm Peiqi Duan, a senior undergraduate in the <a href="https://iiis.tsinghua.edu.cn/en/yaoclass/">Yao Class</a> at Tsinghua University's Institute for Interdisciplinary Information Sciences (IIIS). My research focuses on representation learning for loco-manipulation.</p>
+              <p>My research experience includes working with <a href="http://hxu.rocks/">Prof. Huazhe Xu</a> on robot learning and interning with <a href="https://yuewang.xyz/">Prof. Yue Wang</a> on real-to-sim transfer.</p>
               <p>Feel free to contact me to chat about robots, badminton, or Midwest emo!</p>
               <p style="text-align:center">
                 <a href="mailto:dpq23@mails.tsinghua.edu.cn">Email</a>
@@ -45,7 +44,7 @@
               </p>
             </td>
             <td style="padding:2.5%;width:20%;max-width:20%">
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/profile.png">
+              <img style="width:100%;max-width:100%" alt="Portrait of Peiqi Duan" src="images/profile.png">
 
             </td>
           </tr>
@@ -65,7 +64,7 @@
           {% if cat == 'research' %}
           <tr>
             <td style="padding:2.5%;width:40%;vertical-align:middle;min-width:120px">
-              <img src="{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
+              <img src="{{post.image}}" alt="{{ post.title | escape }}" loading="lazy" style="width:auto; height:auto; max-width:100%;" />
             </td>
             <td style="padding:2.5%;width:75%;vertical-align:middle">
               <h3>{{post.title}}</h3>
@@ -76,7 +75,7 @@
               <em>{{post.venue}}</em>, {{ post.date | date: "%Y" }}
               <br>
               {% if post.arxiv %}
-              <a href="{{post.arxiv}}">arxiv</a> 
+              <a href="{{post.arxiv}}">arXiv</a>
               {% endif %}
               {% if post.video %}
               /<a href="{{post.video}}">video</a> 
@@ -113,7 +112,7 @@
             <td style="padding:0px">
               <br>
               <p style="text-align:center;font-size:small;">
-                Design and source code from <a style="font-size:small;" href="https://jonbarron.info">Jon Barron's website.</a> Profile taken by <a href="https://www.linkedin.com/in/liu-yiduo-159aa8349/">Yiduo Liu</a>. 
+                Website design adapted from <a style="font-size:small;" href="https://jonbarron.info/">Jon Barron's website</a>. Portrait by <a href="https://www.linkedin.com/in/liu-yiduo-159aa8349/">Yiduo Liu</a>.
               </p>
             </td>
           </tr>

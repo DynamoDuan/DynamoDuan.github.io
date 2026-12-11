@@ -9,5 +9,4 @@ authors: "Feng Chen*, Botian Xu*, Pu Hua, Peiqi Duan, Yanchao Yang, Yi Ma, Huazh
 venue: "arXiv preprint"
 arxiv: https://arxiv.org/pdf/2410.08172
 ---
-Propose a comprehensive evaluation framework for generative robotic simulations, assessing quality, diversity, and generalization using foundation models, world models and imitation learning algorithms.
-Benchmark current SOTA generative simulation pipelines.
+We propose a comprehensive framework for evaluating generative robotic simulations in terms of quality, diversity, and generalization. Using foundation models, world models, and imitation learning algorithms, we benchmark state-of-the-art generative simulation pipelines.
