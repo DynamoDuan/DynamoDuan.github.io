@@ -22,3 +22,8 @@ Adapted from [Leonid Keselman's template](https://github.com/leonidk/leonidk.git
 based on [Jekyll Now](https://github.com/barryclark/jekyll-now) and
 [Jon Barron's website](https://jonbarron.info/).
 See `LICENSE` for the template license.
+
+The guitar favicon is adapted from [Twemoji](https://github.com/twitter/twemoji),
+Copyright Twitter, Inc. and other contributors, licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The original red guitar has been recolored green.
